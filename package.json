@@ -1,0 +1,10 @@
+{
+  "name": "sifat-matras",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sifat Matras — 10 yillik ishlab chiqarish tajribasi. Rasmiy mobil veb-katalog.",
+  "scripts": {
+    "start": "npx serve .",
+    "deploy": "npx vercel --prod"
+  }
+}
